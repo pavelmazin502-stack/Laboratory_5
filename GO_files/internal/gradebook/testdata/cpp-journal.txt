@@ -1,0 +1,8 @@
+1 "add-user" "teacher" "Смирнова Ольга Павловна"
+1 "add-user" "student" "Иванов Иван Сергеевич"
+1 "add-subject" "Программирование"
+1 "assign" "1" "2"
+1 "assign" "1" "3"
+2 "add-report" "1" "Наследование в C++"
+3 "book" "1" "1"
+2 "approve" "1" "1" "3"
