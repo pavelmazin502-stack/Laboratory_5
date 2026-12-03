@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -Wl,--dependency-file=CMakeFiles/gradebook.dir/link.d CMakeFiles/gradebook.dir/gradebook.cpp.o -o gradebook

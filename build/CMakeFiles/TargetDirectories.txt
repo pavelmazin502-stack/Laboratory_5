@@ -1,0 +1,4 @@
+/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_5/build/CMakeFiles/gradebook.dir
+/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_5/build/CMakeFiles/export_grades.dir
+/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_5/build/CMakeFiles/edit_cache.dir
+/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_5/build/CMakeFiles/rebuild_cache.dir

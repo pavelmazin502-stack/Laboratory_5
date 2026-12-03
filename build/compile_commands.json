@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_5/build",
+  "command": "/usr/bin/c++   -g -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/gradebook.dir/gradebook.cpp.o -c \"/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_5/gradebook.cpp\"",
+  "file": "/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_5/gradebook.cpp",
+  "output": "CMakeFiles/gradebook.dir/gradebook.cpp.o"
+},
+{
+  "directory": "/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_5/build",
+  "command": "/usr/bin/c++   -g -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles/export_grades.dir/export_grades.cpp.o -c \"/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_5/export_grades.cpp\"",
+  "file": "/home/pavelmazhin78/Рабочий стол/Программирование /3 семестр/Лабораторные работы/Laboratory_5/export_grades.cpp",
+  "output": "CMakeFiles/export_grades.dir/export_grades.cpp.o"
+}
+]
